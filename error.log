@@ -1,0 +1,32 @@
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.45
+   Compiling serde_core v1.0.228
+   Compiling serde v1.0.228
+   Compiling zmij v1.0.21
+   Compiling serde_json v1.0.149
+   Compiling generic-array v0.14.9
+   Compiling typenum v1.19.0
+   Compiling schemars v0.8.22
+   Compiling num-traits v0.2.19
+   Compiling itertools v0.10.5
+   Compiling thiserror v1.0.69
+   Compiling prettyplease v0.2.37
+    Checking byteorder v1.5.0
+    Checking escape-bytes v0.1.1
+   Compiling heapless v0.8.0
+   Compiling rustc_version v0.4.1
+    Checking ethnum v1.5.2
+    Checking stable_deref_trait v1.2.1
+    Checking static_assertions v1.1.0
+error[E0463]: can't find crate for `core`
+  |
+  = note: the `wasm32-unknown-unknown` target may not be installed
+  = help: consider downloading the target with `rustup target add wasm32-unknown-unknown`
+
+For more information about this error, try `rustc --explain E0463`.
+error: could not compile `escape-bytes` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `byteorder` (lib) due to 1 previous error
+error: could not compile `stable_deref_trait` (lib) due to 1 previous error
+error: could not compile `static_assertions` (lib) due to 1 previous error
+error: could not compile `ethnum` (lib) due to 1 previous error
